@@ -4,22 +4,22 @@ Cahn--Hilliard（カーン＝ヒリアード、カーン・ヒリアード）方
 単独の Cahn--Hilliard 方程式は温度を固定した状況を考えているので，温度変化まで考慮に入れるには熱方程式とカップルした連立方程式を考える必要がある．
 ## 導出
 - J.W. Cahn, J.E. Hilliard, Free energy of a nonuniform system. I. Interfacial free energy, J. Chem. Phys. (1958). doi:10.1063/1.1744102. 
- Cahn--Hilliard 方程式を初めて導出した論文
+    - Cahn--Hilliard 方程式を初めて導出した論文
 ## 物理背景
 ### Dirichlet 境界条件
 - Liu, Changchun. "On the convective Cahn–Hilliard equation with degenerate mobility." Journal of Mathematical Analysis and Applications 344.1 (2008): 124-144.
- 結晶成長におけるファセットとコーナーの形成の連続モデル
+    - 結晶成長におけるファセットとコーナーの形成の連続モデル
 ### 別のコンテクストでの導出
 - Hazewinkel, Michiel; Kaashoek, Johan F.; Leynse, Bart, Pattern formation for a one-dimensional evolution equation based on Thom's river basin model. Disequilibrium and self-organisation (Klosterneuburg, 1983/Windsor, 1985), 23–46, Math. Appl., 30, Reidel, Dordrecht, 1986. 
- Thom の河川流域モデルの極限として Cahn--Hilliard 方程式を導出した．
+    - Thom の河川流域モデルの極限として Cahn--Hilliard 方程式を導出した．
 - Cohen, Donald S.; Murray, James D., A generalized diffusion model for growth and dispersal in a population. J. Math. Biol. 12 (1981), no. 2, 237–249. (cite: 50 on 2019.5.20)
- 合金におけるスピノーダル分解とは別の，経済の context で Cahn--Hilliard 方程式を導出した．
+    - 合金におけるスピノーダル分解とは別の，経済の context で Cahn--Hilliard 方程式を導出した．
 # Singularly Perturbed Cahn--Hilliard 方程式
 時間に関して2階微分が含まれる Cahn--Hilliard 方程式
 - Debussche, Arnaud, A singular perturbation of the Cahn-Hilliard equation.  Asymptotic Anal. 4 (1991), no. 2, 161–185. (cite: 21 on 2019.5.20)
- Cahn--Hilliard 方程式に時間に関する２階微分項を付加した singularly perturbed Cahn--Hilliard 方程式．
+    - Cahn--Hilliard 方程式に時間に関する２階微分項を付加した singularly perturbed Cahn--Hilliard 方程式．
 - Hale, Jack K.; Raugel, Geneviève, Upper semicontinuity of the attractor for a singularly perturbed hyperbolic equation. , J. Differential Equations 73 (1988), no. 2, 197–214. (cite: 89 on 2019.5.20)
- Allen--Cahn 方程式に時間に関する2階微分項を付加した singularly perturbed 双曲型方程式．
+    - Allen--Cahn 方程式に時間に関する2階微分項を付加した singularly perturbed 双曲型方程式．
 # Cahn--Hilliard--Gurtin 方程式、viscous Cahn--Hilliard 方程式
 Cahn--Hilliard--Gurtin 方程式の isotropic な場合が viscous Cahn--Hilliard 方程式に相当する．
 ## 導出
@@ -34,7 +34,7 @@ Cahn--Hilliard--Gurtin 方程式の isotropic な場合が viscous Cahn--Hilliar
 ## log 型ポテンシャル
 - L. Cherfils, A. Miranville, S. Zelik, The Cahn-Hilliard Equation with Logarithmic Potentials, Milan J. Math. 79 (2011) 561–596.
 - Debussche, Arnaud; Dettori, Lucia, On the Cahn-Hilliard equation with a logarithmic free energy. Nonlinear Anal. 24 (1995), no. 10, 1491–1514.
- Cahn--Hilliard 方程式で初めて log 型ポテンシャルを考察した論文か？
+    - Cahn--Hilliard 方程式で初めて log 型ポテンシャルを考察した論文か？
 ---
 # 研究者
 - 深尾武史氏(京都教育大学) http://math.kyokyo-u.ac.jp/~fukao/index.html
@@ -51,16 +51,16 @@ Cahn--Hilliard--Gurtin 方程式の isotropic な場合が viscous Cahn--Hilliar
 - Li, Jeong, Shin, Kim 2013
 ## 動的境界条件
 - Li, Yibao; Jeong, Darae; Kim, Hyundong; Lee, Chaeyoung; Kim, Junseok Comparison study on the different dynamics between the Allen-Cahn and the Cahn-Hilliard equations. Comput. Math. Appl. 77 (2019), no. 2, 311–322.
- アレン＝カーン方程式とカーン＝ヒリアード方程式とを数値シミュレーションで比較している.
+    - アレン＝カーン方程式とカーン＝ヒリアード方程式とを数値シミュレーションで比較している.
 - Cherfils, Laurence; Petcu, Madalina; Pierre, Morgan A numerical analysis of the Cahn-Hilliard equation with dynamic boundary conditions. Discrete Contin. Dyn. Syst. 27 (2010), no. 4, 1511–1533. (citation: 19 on 2019.5.5)
 - Israel Miranville Petcu 2015
 ### 現象に即した数値計算を目指して
-化学的自由エネルギーは平衡状態図のデータベースを参考にすれば，実際の物質が持つ自由エネルギーを知ることができる．
+- 小山敏幸, "Cahn--Hilliardの非線形拡散方程式に基づく解析" http://tkoyama.web.nitech.ac.jp/docs/spinodal/Spinodal.pdf
+    - 化学的自由エネルギーは平衡状態図のデータベースを参考にすれば，実際の物質が持つ自由エネルギーを知ることができる．
 また，結晶構造の異なる物質の相分離を扱う場合には，晶癖面の存在から勾配エネルギー項に異方性を考慮する必要が生じる．しかしこの場合には二相の結晶構造が異なるため，Cahn--Hilliard方程式を用いることはできなくなる．
 数値計算をする場合にはPhase-field法が適用可能である．
 固相の相変態の場合は，弾性歪エネルギーが組織形態に大きな影響を及ぼすことに注意する必要がある．特に数値計算をする場合には弾性歪エネルギーの正確な評価が必要になる．
 実際の材料の相分離組織形態を記述するには非等方弾性論に基づき，弾性率の局所組成依存性を考慮する必要がある．
-cf. 小山敏幸, "Cahn--Hilliardの非線形拡散方程式に基づく解析" http://tkoyama.web.nitech.ac.jp/docs/spinodal/Spinodal.pdf]]
 ---
 # スピノーダル分解 (Spinodal Decomposition)
 - 高分子混合系のスピノーダル分解
