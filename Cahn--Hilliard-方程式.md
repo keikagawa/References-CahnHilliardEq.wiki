@@ -45,7 +45,7 @@ Cahn--Hilliard--Gurtin 方程式の isotropic な場合が viscous Cahn--Hilliar
 - 降旗, 恩田, 森, Cahn-Hilliard 方程式の差分法による数値的解法
 - Elliott, Charles M.; French, Donald A. Numerical studies of the Cahn-Hilliard equation for phase separation. IMA J. Appl. Math. 38 (1987), no. 2, 97–128. (citation: 89 on 2019.5.5)
 - Blowey, J. F.; Elliott, C. M. The Cahn-Hilliard gradient theory for phase separation with nonsmooth free energy. II. Numerical analysis. European J. Appl. Math. 3 (1992), no. 2, 147–179. (citation: 72 on 2019.5.5)
-# Neumann 境界条件
+## Neumann 境界条件
 - Li, Choi, Kim 2016
 ## Dirichlet 境界条件
 - Li, Jeong, Shin, Kim 2013
